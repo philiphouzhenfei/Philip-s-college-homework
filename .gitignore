@@ -1,7 +1,11 @@
 *.exe
 *.pdf
 *.chm
-.vscode
 *.rar
 *.zip
 *.7z
+
+.vscode
+testpy.py
+test_cpp.cpp
+test_vsc.c
